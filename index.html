@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна 2 - Варіант 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="section">
+        <h2>Додаткове завдання: Випадаючий список з пошуком</h2>
+        <div class="dropdown-container">
+            <input type="text" id="searchInput" placeholder="Почніть вводити (напр. 'Яблуко')...">
+            <ul id="dropdownList">
+                <li class="dropdown-item">Яблуко</li>
+                <li class="dropdown-item">Банан</li>
+                <li class="dropdown-item">Апельсин</li>
+                <li class="dropdown-item">Груша</li>
+                <li class="dropdown-item">Виноград</li>
+                <li class="dropdown-item">Кавун</li>
+            </ul>
+            <div id="noMatch">Нічого не знайдено</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Основне завдання: Динамічна таблиця (Калькулятор)</h2>
+        <p><i>Введіть математичний вираз (напр. <b>5+10*2</b>) і натисніть <b>Enter</b> для розрахунку.</i></p>
+        
+        <button id="addRowBtn" style="margin-bottom: 15px;">+ Додати рядок</button>
+        
+        <table id="mathTable">
+            <thead>
+                <tr>
+                    <th>Дані 1</th>
+                    <th>Дані 2</th>
+                    <th>Дія</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
